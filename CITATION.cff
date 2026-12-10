@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+message: >-
+  If you use the Robotics Simulation Labs, please cite the paper
+  listed under preferred-citation. Thanks!
+type: software
+title: "Robotics Simulation Labs"
+abstract: >-
+  A set of tutorials to practice mobile robotics concepts with the Webots
+  open-source robot simulator and Python, covering line following with
+  state machines, vision-based control, odometry-based localization,
+  go-to-goal PID control, trajectory tracking, combining behaviors,
+  hardware-in-the-loop simulation and path planning with Dijkstra.
+authors:
+  - family-names: Martins
+    given-names: Felipe N.
+    affiliation: "Hanze University of Applied Sciences"
+    orcid: "https://orcid.org/0000-0003-1032-6162"
+repository-code: "https://github.com/felipenmartins/Robotics-Simulation-Labs"
+url: "https://felipenmartins.github.io/Robotics-Simulation-Labs/"
+license: MIT
+keywords:
+  - robotics
+  - mobile robots
+  - Webots
+  - Python
+  - simulation
+  - hardware-in-the-loop
+  - robotics education
+preferred-citation:
+  type: conference-paper
+  title: >-
+    Teaching Practical Robotics During the COVID-19 Pandemic: A Case Study
+    on Regular and Hardware-in-the-Loop Simulations
+  authors:
+    - family-names: Lima
+      given-names: José
+      orcid: "https://orcid.org/0000-0001-7902-1207"
+    - family-names: Martins
+      given-names: Felipe N.
+      orcid: "https://orcid.org/0000-0003-1032-6162"
+    - family-names: Costa
+      given-names: Paulo
+      orcid: "https://orcid.org/0000-0002-4846-271X"
+  collection-title: "ROBOT2022: Fifth Iberian Robotics Conference"
+  collection-type: proceedings
+  conference:
+    name: "Iberian Robotics Conference (ROBOT 2022)"
+    city: Zaragoza
+    country: ES
+    date-start: 2022-11-23
+    date-end: 2022-11-25
+  isbn: "978-3-031-21065-5"
+  publisher:
+    name: "Springer International Publishing"
+    city: Cham
+  start: 538
+  end: 549
+  year: 2022
+  month: 11
+  doi: 10.1007/978-3-031-21065-5_44
+  url: "https://link.springer.com/chapter/10.1007/978-3-031-21065-5_44"
